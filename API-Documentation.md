@@ -2,18 +2,18 @@
 
 ## Index
 
-* [ZipLocal](#ZipLocal)
-	* [ZipLocal.zip(path, callback)](#ZipLocal.zip)
-	* [ZipLocal.unzip(path, callback)](#ZipLocal.unzip)
-	* [ZipLocal.sync.zip(path)](#ZipLocal.sync.zip)
-	* [ZipLocal.sync.unzip(path)](#ZipLocal.sync.unzip)
-* [ZipExport](#ZipExport)
-	* [ZipExport#compress()](#ZipExport.compress)
-	* [ZipExport#memory()](#ZipExport.memory)
-	* [ZipExport#save(path, callback)](#ZipExport.save)
-* [ZippedFS](#ZippedFS)
-	* [ZippedFS#contents()](#ZippedFS.contents)
-	* [ZippedFS#read(path, type)](#ZippedFS.read)	     	
+* [ZipLocal](#ziplocal)
+	* [ZipLocal.zip(path, callback)](#ziplocalzippath-callback)
+	* [ZipLocal.unzip(path, callback)](#ziplocalunzippath-callback)
+	* [ZipLocal.sync.zip(path)](#ziplocalsynczippath)
+	* [ZipLocal.sync.unzip(path)](#ziplocalsyncunzippath)
+* [ZipExport](#zipexport)
+	* [ZipExport#compress()](#zipexportcompress)
+	* [ZipExport#memory()](#zipexportmemory)
+	* [ZipExport#save(path, callback)](#zipexportsavepath-callback)
+* [ZippedFS](#zippedfs)
+	* [ZippedFS#contents()](#zippedfscontents)
+	* [ZippedFS#read(path, type)](#zippedfsreadpath-callback)	     	
 
 <h2 id="ZipLocal">ZipLocal</h2>
 
@@ -24,7 +24,7 @@ zips a given file/directory asynchronously.
 
 **parameter** path `String` : the path to the file/directory to be zipped.
 
-**parameter** callback `Function`: the function to be called when the zipping is done. it takes one argument, which is a [ZipExport](#Zip-Export) object.
+**parameter** callback `Function`: the function to be called when the zipping is done. it takes one argument, which is a [ZipExport](#zipexport) object.
 
 ***
 
@@ -33,7 +33,7 @@ unzips a given zip file asynchronously
 
 **parameter** path `String` : the path to the zip file to be unzipped.
 
-**parameter** callback `Function`: the function to be called when the unzipping is done. It takes one argument, which is a [ZipExport](#Zip-Export) object.
+**parameter** callback `Function`: the function to be called when the unzipping is done. It takes one argument, which is a [ZipExport](#zipexport) object.
 
 ***
 
@@ -42,7 +42,7 @@ zips a given file/directory synchronously
 
 **parameter** path `String` : the path to the file/directory to be zipped.
 
-**returns** `Object`: an instance of [ZipExport](#ZipExport) object.
+**returns** `Object`: an instance of [ZipExport](#zipexport) object.
 
 ***
 
@@ -51,7 +51,7 @@ unzips a given zip file synchronously
 
 **parameter** path `String` : the path to the zip file to be unzipped.
 
-**returns** `Object`: an instance of [ZipExport](#ZipExport) object.
+**returns** `Object`: an instance of [ZipExport](#zipexport) object.
 
 
 <h2 id="ZipExport">ZipExport</h2>
@@ -70,7 +70,7 @@ exports in memory by returning the zipped/unzipped file representation in memory
 
 **returns** `Object`:
 * instance of **Buffer** in zipping context.
-* instnace of [ZippedFS](#ZippedFS) in unzipping context.
+* instnace of [ZippedFS](#zippedfs) in unzipping context.
 
 ***
 
