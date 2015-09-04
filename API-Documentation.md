@@ -56,7 +56,7 @@ unzips a given zip file synchronously
 
 <h2 id="ZipExport">ZipExport</h2>
 
-This object handles exporting the zipped/unzipped files. It is passed to callbacks of the asynchrnous `ZipLocal.zip` and `ZipLocal.unzip` or returned from thier synchrnous versions.
+This object handles exporting the zipped/unzipped files. It is passed to callbacks of the asynchronous `ZipLocal.zip` and `ZipLocal.unzip` or returned from their synchronous versions.
 
 <h3 id="ZipExport.compress">ZipExport#compress()</h3>
 sets the object so that the exported format will be compressed (only in context of zipping).
