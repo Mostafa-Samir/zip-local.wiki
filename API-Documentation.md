@@ -20,7 +20,7 @@
 
 This is the main object in the library and it's the object that you import in the require statment. 
 
-<h3 id = "ziplocal.zip">ZipLocal.zip(path | buffer | zippedFS, callback | name,  [shiftedCallback])</h3>
+<h3 id = "ziplocal.zip">ZipLocal.zip(path | buffer | unzippedfs, callback | name,  [shiftedCallback])</h3>
 zips a given file/directory asynchronously.
 
 **parameter** path | buffer | unzippedfs `String | Buffer | ZippedFS` : the path to the file/directory to be zipped, the buffer containing the file to be zipped or a ZippedFS form a previously unzipped file.
@@ -45,7 +45,7 @@ unzips a given zip file asynchronously
 <h3 id="ZipLocal.sync.zip">ZipLocal.sync.zip(path | buffer| unzippedfs, [name])</h3>
 zips a given file/directory synchronously
 
-**parameter** path | buffer `String | Buffer`: the path to the file/directory to be zipped, the buffer containing the file to be zipped  or a ZippedFS form a previously unzipped file.
+**parameter** path | buffer | unzippedfs `String | Buffer | ZippedFS`: the path to the file/directory to be zipped, the buffer containing the file to be zipped  or a ZippedFS form a previously unzipped file.
 
 **parameter** name `String`: the name of the file in case a buffer is passed in the first argument.
 
