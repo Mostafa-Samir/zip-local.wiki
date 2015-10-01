@@ -3,10 +3,10 @@
 ## Index
 
 * [ZipLocal](#ziplocal)
-	* [ZipLocal.zip(path | buffer, callback | name,  [shiftedCallback])](#ziplocalzippath-callback)
-	* [ZipLocal.unzip(path | buffer, callback)](#ziplocalunzippath-callback)
-	* [ZipLocal.sync.zip(path | buffer, [name])](#ziplocalsynczippath)
-	* [ZipLocal.sync.unzip(path | buffer)](#ziplocalsyncunzippath)
+	* [ZipLocal.zip(path | buffer, callback | name,  [shiftedCallback])](#ziplocalzippath--buffer-callback--name--shiftedcallback)
+	* [ZipLocal.unzip(path | buffer, callback)](#ziplocalunzippath--buffer-callback)
+	* [ZipLocal.sync.zip(path | buffer, [name])](#ziplocalsynczippath--buffer-name)
+	* [ZipLocal.sync.unzip(path | buffer)](#ziplocalsyncunzippath--buffer)
 * [ZipExport](#zipexport)
     * [ZipExport#lowLevel()](#zipexportlowlevel)
 	* [ZipExport#compress()](#zipexportcompress)
