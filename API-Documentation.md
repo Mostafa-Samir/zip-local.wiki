@@ -3,11 +3,12 @@
 ## Index
 
 * [ZipLocal](#ziplocal)
-	* [ZipLocal.zip(path, callback)](#ziplocalzippath-callback)
-	* [ZipLocal.unzip(path, callback)](#ziplocalunzippath-callback)
-	* [ZipLocal.sync.zip(path)](#ziplocalsynczippath)
-	* [ZipLocal.sync.unzip(path)](#ziplocalsyncunzippath)
+	* [ZipLocal.zip(path | buffer, callback | name,  [shiftedCallback])](#ziplocalzippath-callback)
+	* [ZipLocal.unzip(path | buffer, callback)](#ziplocalunzippath-callback)
+	* [ZipLocal.sync.zip(path | buffer, [name])](#ziplocalsynczippath)
+	* [ZipLocal.sync.unzip(path | buffer)](#ziplocalsyncunzippath)
 * [ZipExport](#zipexport)
+        * [ZipExport#lowLevel()](#zipexportlowLevel)
 	* [ZipExport#compress()](#zipexportcompress)
 	* [ZipExport#memory()](#zipexportmemory)
 	* [ZipExport#save(path, callback)](#zipexportsavepath-callback)
@@ -19,37 +20,43 @@
 
 This is the main object in the library and it's the object that you import in the require statment. 
 
-<h3 id = "ziplocal.zip">ZipLocal.zip(path, callback)</h3>
+<h3 id = "ziplocal.zip">ZipLocal.zip(path | buffer, callback | name,  [shiftedCallback])</h3>
 zips a given file/directory asynchronously.
 
-**parameter** path `String` : the path to the file/directory to be zipped.
+**parameter** path | buffer `String | Buffer` : the path to the file/directory to be zipped or the buffer containing the file to be zipped.
 
-**parameter** callback `Function`: the function to be called when the zipping is done. it takes one argument, which is a [ZipExport](#zipexport) object.
+**parameter** callback | name `Function | String`: the function to be called when the zipping is done or the name of the file in case a buffer is passed in the first argument.
+
+**parameter*** shiftedCallback `Function`: the function to be called when the zipping is done in case a buffer is passed in the first argument.
+
+The callback takes one argument, which is a [ZipExport](#zipexport) object.
 
 ***
 
-<h3 id="ZipLocal.unzip">ZipLocal.unzip(path, callback)</h3>
+<h3 id="ZipLocal.unzip">ZipLocal.unzip(path | buffer, callback)</h3>
 unzips a given zip file asynchronously
 
-**parameter** path `String` : the path to the zip file to be unzipped.
+**parameter** path | buffer `String | Buffer` : the path to the zip file to be unzipped or the buffer containing it.
 
 **parameter** callback `Function`: the function to be called when the unzipping is done. It takes one argument, which is a [ZipExport](#zipexport) object.
 
 ***
 
-<h3 id="ZipLocal.sync.zip">ZipLocal.sync.zip(path)</h3>
+<h3 id="ZipLocal.sync.zip">ZipLocal.sync.zip(path | buffer, [name])</h3>
 zips a given file/directory synchronously
 
-**parameter** path `String` : the path to the file/directory to be zipped.
+**parameter** path | buffer `String | Buffer`: the path to the file/directory to be zipped or the buffer containing the file to be zipped.
+
+**parameter** name `String`: the name of the file in case a buffer is passed in the first argument.
 
 **returns** `Object`: an instance of [ZipExport](#zipexport) object.
 
 ***
 
-<h3 id="ZipLocal.sync.unzip">ZipLocal.sync.unzip(path)</h3>
+<h3 id="ZipLocal.sync.unzip">ZipLocal.sync.unzip(path | buffer)</h3>
 unzips a given zip file synchronously
 
-**parameter** path `String` : the path to the zip file to be unzipped.
+**parameter** path | buffer `String | Buffer` : the path to the zip file to be unzipped or the buffer containing it.
 
 **returns** `Object`: an instance of [ZipExport](#zipexport) object.
 
@@ -57,6 +64,13 @@ unzips a given zip file synchronously
 <h2 id="ZipExport">ZipExport</h2>
 
 This object handles exporting the zipped/unzipped files. It is passed to callbacks of the asynchronous `ZipLocal.zip` and `ZipLocal.unzip` or returned from their synchronous versions.
+
+<h3 id = "ZipExport.lowLevel">ZipExport#lowLevel()</h3>
+returns the underlying `JSZip` that low level operations that could be done on the zipped/unzipped data.
+
+** returns** `Object`: instance of `JSZip` object.
+
+Review the [JSZip API Documentation](http://stuk.github.io/jszip/documentation/api_jszip.html) to know the provided low level operations.
 
 <h3 id="ZipExport.compress">ZipExport#compress()</h3>
 sets the object so that the exported format will be compressed (only in context of zipping).
