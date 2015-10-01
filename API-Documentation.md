@@ -8,7 +8,7 @@
 	* [ZipLocal.sync.zip(path | buffer, [name])](#ziplocalsynczippath)
 	* [ZipLocal.sync.unzip(path | buffer)](#ziplocalsyncunzippath)
 * [ZipExport](#zipexport)
-        * [ZipExport#lowLevel()](#zipexportlowLevel)
+    * [ZipExport#lowLevel()](#zipexportlowlevel)
 	* [ZipExport#compress()](#zipexportcompress)
 	* [ZipExport#memory()](#zipexportmemory)
 	* [ZipExport#save(path, callback)](#zipexportsavepath-callback)
@@ -27,7 +27,7 @@ zips a given file/directory asynchronously.
 
 **parameter** callback | name `Function | String`: the function to be called when the zipping is done or the name of the file in case a buffer is passed in the first argument.
 
-**parameter*** shiftedCallback `Function`: the function to be called when the zipping is done in case a buffer is passed in the first argument.
+**parameter** shiftedCallback `Function`: the function to be called when the zipping is done in case a buffer is passed in the first argument.
 
 The callback takes one argument, which is a [ZipExport](#zipexport) object.
 
@@ -68,9 +68,11 @@ This object handles exporting the zipped/unzipped files. It is passed to callbac
 <h3 id = "ZipExport.lowLevel">ZipExport#lowLevel()</h3>
 returns the underlying `JSZip` that low level operations that could be done on the zipped/unzipped data.
 
-** returns** `Object`: instance of `JSZip` object.
+**returns** `Object`: instance of `JSZip` object.
 
 Review the [JSZip API Documentation](http://stuk.github.io/jszip/documentation/api_jszip.html) to know the provided low level operations.
+
+***
 
 <h3 id="ZipExport.compress">ZipExport#compress()</h3>
 sets the object so that the exported format will be compressed (only in context of zipping).
