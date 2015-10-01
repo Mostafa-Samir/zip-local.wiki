@@ -3,9 +3,9 @@
 ## Index
 
 * [ZipLocal](#ziplocal)
-	* [ZipLocal.zip(path | buffer | unzippedfs, callback | name,  [shiftedCallback])](#ziplocalzippath--buffer-callback--name--shiftedcallback)
+	* [ZipLocal.zip(path | buffer | unzippedfs, callback | name,  [shiftedCallback])](#ziplocalzippath--buffer--unzippedfs-callback--name--shiftedcallback)
 	* [ZipLocal.unzip(path | buffer, callback)](#ziplocalunzippath--buffer-callback)
-	* [ZipLocal.sync.zip(path | buffer | unzippedfs, [name])](#ziplocalsynczippath--buffer-name)
+	* [ZipLocal.sync.zip(path | buffer | unzippedfs, [name])](#ziplocalsynczippath--buffer-unzippedfs-name)
 	* [ZipLocal.sync.unzip(path | buffer)](#ziplocalsyncunzippath--buffer)
 * [ZipExport](#zipexport)
     * [ZipExport#lowLevel()](#zipexportlowlevel)
