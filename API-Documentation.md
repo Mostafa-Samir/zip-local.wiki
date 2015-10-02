@@ -66,7 +66,7 @@ unzips a given zip file synchronously
 This object handles exporting the zipped/unzipped files. It is passed to callbacks of the asynchronous `ZipLocal.zip` and `ZipLocal.unzip` or returned from their synchronous versions.
 
 <h3 id = "ZipExport.lowLevel">ZipExport#lowLevel()</h3>
-returns the underlying `JSZip` that low level operations that could be done on the zipped/unzipped data.
+returns the underlying `JSZip` object that contains the low level operations that could be done on the zipped/unzipped data.
 
 **returns** `Object`: instance of `JSZip` object.
 
