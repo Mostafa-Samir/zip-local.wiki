@@ -29,7 +29,7 @@ zips a given file/directory asynchronously.
 
 **parameter** shiftedCallback `Function`: the function to be called when the zipping is done in case a buffer is passed in the first argument.
 
-The callback takes one argument, which is a [ZipExport](#zipexport) object.
+The callback takes two arguments: a possible error and a [ZipExport](#zipexport) object.
 
 ***
 
@@ -38,7 +38,7 @@ unzips a given zip file asynchronously
 
 **parameter** path | buffer `String | Buffer` : the path to the zip file to be unzipped or the buffer containing it.
 
-**parameter** callback `Function`: the function to be called when the unzipping is done. It takes one argument, which is a [ZipExport](#zipexport) object.
+**parameter** callback `Function`: the function to be called when the unzipping is done. It takes two arguments: a possible error and a [ZipExport](#zipexport) object.
 
 ***
 
@@ -95,7 +95,7 @@ writes the zipped/unzipped file to disk
 
 **parameter** path `String`: the path to the save location. If this parameter was passed no argument or passed `null` in the context of unzipping, the file will be extracted in the process's current working directory.
 
-**parameter** callback `Function`: the function to be called when saving is done (only in asynchronous context).
+**parameter** callback `Function`: the function to be called when saving is done (only in asynchronous context). The function is passed a possible error.
 
 <h2 id="ZippedFS">ZippedFS</h2>
 This object provides a mini-filesystem to work with unzipped files in memory. It's returned from `ZipExport#memory` in context of unzipping.
